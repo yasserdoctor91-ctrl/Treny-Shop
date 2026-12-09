@@ -10,6 +10,7 @@ import {
   exportSettings, 
   importSettings, 
   DEFAULT_SETTINGS,
+  TRENDY_LOGO_PATH,
   isEditorAuthenticated,
   verifyCredentials,
   loginEditorSession,
@@ -140,7 +141,7 @@ function updateImagePreviewElements() {
 
   const avatarImg = document.getElementById('avatar-preview-img');
   if (avatarImg) {
-    avatarImg.src = settings.profile.avatar || './logo.svg';
+    avatarImg.src = settings.profile.avatar || TRENDY_LOGO_PATH;
   }
 
   const logoPathInput = document.getElementById('logo-url-path');
@@ -206,10 +207,10 @@ function bindFormChangeEvents() {
   const removeAvatarBtn = document.getElementById('btn-remove-avatar');
   if (removeAvatarBtn) {
     removeAvatarBtn.addEventListener('click', () => {
-      settings.profile.avatar = './logo.svg';
+      settings.profile.avatar = TRENDY_LOGO_PATH;
       updateImagePreviewElements();
       updateLivePreview();
-      showToast('تمت استعادة صورة اللوجو الافتراضية SVG', 'info');
+      showToast('تمت استعادة شعار تريندي الافتراضي', 'info');
     });
   }
 
@@ -255,11 +256,13 @@ function bindFormChangeEvents() {
     // Set matching preset colors if preset chosen
     if (val === 'clean-minimalism') {
       settings.theme.mode = 'light';
-      settings.colors.background = '#f8fafc';
-      settings.colors.primary = '#4f46e5';
-      settings.colors.secondary = '#6366f1';
-      settings.colors.text = '#0f172a';
+      settings.colors.background = '#ffeadb';
+      settings.colors.primary = '#cb9795';
+      settings.colors.secondary = '#dfb6b5';
+      settings.colors.text = '#2d1f1f';
       settings.colors.buttonBg = '#ffffff';
+      settings.colors.buttonBorder = '#dfb6b5';
+      settings.colors.buttonHover = '#fff4ec';
     } else if (val === 'dark-luxury') {
       settings.colors.background = '#0f172a';
       settings.colors.primary = '#6366f1';
@@ -463,7 +466,7 @@ function renderEditableLinksList() {
 
         <div style="display: flex; gap: 12px; align-items: center; margin-top: 4px;">
           <div class="form-group" style="margin-bottom:0; flex:1;">
-            <input type="text" class="form-input" data-action="badge" data-id="${link.id}" value="${escapeHtml(link.badge || '')}" placeholder="Badge tag (e.g. NEW, 50% OFF)" style="font-size:0.8rem; padding: 6px 10px;" />
+            <input type="text" class="form-input" data-action="subtitle" data-id="${link.id}" value="${escapeHtml(link.subtitle || link.badge || '')}" placeholder="وصف مختصر أسفل العنوان (Subtitle)" style="font-size:0.8rem; padding: 6px 10px;" />
           </div>
           
           <label style="display:flex; align-items:center; gap:6px; font-size:0.8rem; cursor:pointer; color: var(--color-text-secondary);">
@@ -518,11 +521,12 @@ function bindLinkItemEvents(listContainer) {
           updateLivePreview();
         }
       });
-    } else if (action === 'badge') {
+    } else if (action === 'subtitle' || action === 'badge') {
       element.addEventListener('input', (e) => {
         const link = settings.links.find(l => l.id === id);
         if (link) {
-          link.badge = e.target.value;
+          link.subtitle = e.target.value;
+          link.badge = '';
           updateLivePreview();
         }
       });
@@ -721,13 +725,18 @@ function bindNavbarActions() {
     });
   }
 
+  const addLinkBtn = document.getElementById('btn-add-link');
+  if (addLinkBtn) {
+    addLinkBtn.addEventListener('click', addNewLink);
+  }
+
   if (previewBtn) {
     previewBtn.addEventListener('click', () => {
       saveSettings(settings);
       const newWin = window.open('index.html', '_blank');
       if (newWin) {
         try {
-          newWin.name = 'linkpage_data:' + JSON.stringify(settings);
+          newWin.name = 'linkpage_data_trendy:' + JSON.stringify(settings);
         } catch (e) {}
       }
     });

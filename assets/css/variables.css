@@ -1,55 +1,59 @@
 /**
- * Link Page - Design System Variables
- * Theme tokens, glassmorphism, typography, colors, and shadows.
- * Clean Minimalism Design System.
+ * Trendy Shop - Design System Variables
+ * Luxury Boutique Palette: #cb9795 (Dusty Rose), #dfb6b5 (Blush Clay), #ffeadb (Peach Ivory)
  */
 
 :root {
   /* Fonts */
-  --font-family-base: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-base: 'Cairo', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-display: 'Cormorant Garamond', 'Cairo', Georgia, serif;
   --font-size-base: 16px;
   --font-weight-normal: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-  /* Kady Brand Visual Identity Theme Colors (#FFDADA Soft Rose Background) */
-  --color-primary: #e11d48;
-  --color-primary-hover: #be123c;
-  --color-secondary: #f472b6;
-  --color-accent: #e11d48;
-  
-  --color-bg: #FFDADA;
-  --color-bg-gradient: linear-gradient(135deg, #FFDADA 0%, #fff0f3 50%, #fcd6df 100%);
-  --color-surface: #ffffff;
-  --color-surface-hover: #fff0f3;
-  
-  --color-text: #1f2937;
-  --color-text-secondary: #4b5563;
-  --color-text-muted: #6b7280;
-  --color-border: #FFDADA;
-  --color-border-focus: #e11d48;
+  /* Trendy Shop Brand Palette */
+  --color-primary: #cb9795;
+  --color-primary-deep: #85514f;
+  --color-primary-hover: #734341;
+  --color-secondary: #dfb6b5;
+  --color-accent: #cb9795;
 
-  /* Button Variables - Crisp, Elegant White with Soft Rose Borders */
+  --color-bg: #ffeadb;
+  --color-bg-gradient: linear-gradient(150deg, #ffeadb 0%, #fff5ee 52%, #f8e2d6 100%);
+  --color-surface: #ffffff;
+  --color-surface-soft: #fff9f5;
+  --color-surface-hover: #fff4ec;
+
+  /* High-Contrast Warm Ink Typography */
+  --color-text: #2d1f1f;
+  --color-text-secondary: #684f4e;
+  --color-text-muted: #8a6e6d;
+  --color-border: #dfb6b5;
+  --color-border-subtle: rgba(223, 182, 181, 0.55);
+  --color-border-focus: #cb9795;
+
+  /* Button Variables */
   --btn-bg: #ffffff;
-  --btn-text: #1f2937;
-  --btn-border: #FFDADA;
-  --btn-hover: #fff0f3;
-  --btn-shadow: 0 4px 14px rgba(225, 29, 72, 0.06), 0 0 12px rgba(255, 218, 218, 0.5);
+  --btn-text: #2d1f1f;
+  --btn-border: #dfb6b5;
+  --btn-hover: #fff4ec;
+  --btn-shadow: 0 2px 10px rgba(133, 81, 79, 0.06);
   --btn-radius: 16px;
 
-  /* Card */
+  /* Boutique Card */
   --card-bg: rgba(255, 255, 255, 0.94);
-  --card-border: rgba(255, 218, 218, 0.85);
-  --card-blur: 16px;
+  --card-border: #dfb6b5;
+  --card-blur: 14px;
   --card-radius: 24px;
-  --card-shadow: 0 20px 50px -10px rgba(184, 50, 106, 0.12), 0 0 35px rgba(255, 218, 218, 0.8);
+  --card-shadow: 0 24px 60px -18px rgba(133, 81, 79, 0.16);
 
   /* UI Status Colors */
-  --color-success: #10b981;
-  --color-error: #ef4444;
-  --color-warning: #f59e0b;
-  --color-info: #3b82f6;
+  --color-success: #15803d;
+  --color-error: #b91c1c;
+  --color-warning: #b45309;
+  --color-info: #85514f;
 
   /* Spacing */
   --space-xs: 4px;
@@ -59,79 +63,81 @@
   --space-xl: 32px;
   --space-2xl: 48px;
 
-  /* Transitions */
-  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  /* Transitions (<= 200ms snappy boutique feel) */
+  --transition-fast: 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   --transition-slow: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Light Theme Preset (#FFDADA Soft Rose Background with Crisp Typography) */
+/* Light Theme Preset */
 [data-theme="light"] {
-  --color-primary: #e11d48;
-  --color-secondary: #f472b6;
-  --color-accent: #e11d48;
-  --color-bg: #FFDADA;
-  --color-bg-gradient: linear-gradient(135deg, #FFDADA 0%, #fff0f3 50%, #fcd6df 100%);
+  --color-primary: #cb9795;
+  --color-primary-deep: #85514f;
+  --color-primary-hover: #734341;
+  --color-secondary: #dfb6b5;
+  --color-accent: #cb9795;
+  --color-bg: #ffeadb;
+  --color-bg-gradient: linear-gradient(150deg, #ffeadb 0%, #fff5ee 52%, #f8e2d6 100%);
   --color-surface: #ffffff;
-  --color-surface-hover: #fff0f3;
-  
-  --color-text: #1f2937;
-  --color-text-secondary: #4b5563;
-  --color-text-muted: #6b7280;
-  --color-border: #FFDADA;
-  --color-border-focus: #e11d48;
+  --color-surface-soft: #fff9f5;
+  --color-surface-hover: #fff4ec;
+
+  --color-text: #2d1f1f;
+  --color-text-secondary: #684f4e;
+  --color-text-muted: #8a6e6d;
+  --color-border: #dfb6b5;
+  --color-border-subtle: rgba(223, 182, 181, 0.55);
+  --color-border-focus: #cb9795;
 
   --btn-bg: #ffffff;
-  --btn-text: #1f2937;
-  --btn-border: #FFDADA;
-  --btn-hover: #fff0f3;
-  --btn-shadow: 0 4px 14px rgba(225, 29, 72, 0.06), 0 0 12px rgba(255, 218, 218, 0.5);
+  --btn-text: #2d1f1f;
+  --btn-border: #dfb6b5;
+  --btn-hover: #fff4ec;
+  --btn-shadow: 0 2px 10px rgba(133, 81, 79, 0.06);
 
   --card-bg: rgba(255, 255, 255, 0.94);
-  --card-border: rgba(255, 218, 218, 0.85);
-  --card-shadow: 0 20px 50px -10px rgba(184, 50, 106, 0.12), 0 0 35px rgba(255, 218, 218, 0.8);
+  --card-border: #dfb6b5;
+  --card-shadow: 0 24px 60px -18px rgba(133, 81, 79, 0.16);
 }
 
-/* Dark Theme Preset */
+/* Dark Theme Preset (Velvet Cocoa & Warm Mauve) */
 [data-theme="dark"] {
-  --color-bg: #0f172a;
-  --color-bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  --color-surface: rgba(30, 41, 59, 0.85);
-  --color-surface-hover: rgba(51, 65, 85, 0.95);
-  
-  --color-text: #f8fafc;
-  --color-text-secondary: #94a3b8;
-  --color-text-muted: #64748b;
-  --color-border: rgba(255, 255, 255, 0.12);
+  --color-primary: #cb9795;
+  --color-primary-deep: #cb9795;
+  --color-primary-hover: #dfb6b5;
+  --color-secondary: #dfb6b5;
+  --color-accent: #ffeadb;
 
-  --btn-bg: rgba(255, 255, 255, 0.08);
-  --btn-text: #f8fafc;
-  --btn-border: rgba(255, 255, 255, 0.15);
-  --btn-hover: rgba(255, 255, 255, 0.18);
-  --btn-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --color-bg: #1c1414;
+  --color-bg-gradient: linear-gradient(155deg, #1a1212 0%, #261b1b 55%, #1e1414 100%);
+  --color-surface: #281d1d;
+  --color-surface-soft: #2e2222;
+  --color-surface-hover: #352727;
 
-  --card-bg: rgba(30, 41, 59, 0.8);
-  --card-border: rgba(255, 255, 255, 0.12);
-  --card-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4);
+  --color-text: #ffeadb;
+  --color-text-secondary: #dfb6b5;
+  --color-text-muted: #b59291;
+  --color-border: rgba(223, 182, 181, 0.24);
+  --color-border-subtle: rgba(223, 182, 181, 0.16);
+  --color-border-focus: #cb9795;
+
+  --btn-bg: #2e2222;
+  --btn-text: #ffeadb;
+  --btn-border: rgba(223, 182, 181, 0.25);
+  --btn-hover: #3a2a2a;
+  --btn-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+
+  --card-bg: rgba(38, 27, 27, 0.92);
+  --card-border: rgba(223, 182, 181, 0.24);
+  --card-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.55);
 }
 
 /* Preset Themes */
 [data-theme-preset="clean-minimalism"] {
-  --color-primary: #e11d48;
-  --color-secondary: #f472b6;
-  --color-accent: #e11d48;
-  --color-bg: #FFDADA;
-  --color-bg-gradient: linear-gradient(135deg, #FFDADA 0%, #fff0f3 50%, #fcd6df 100%);
-  --color-surface: #ffffff;
-  --color-text: #1f2937;
-  --color-text-secondary: #4b5563;
-  --btn-bg: #ffffff;
-  --btn-text: #1f2937;
-  --btn-border: #FFDADA;
-  --btn-hover: #fff0f3;
-  --card-bg: rgba(255, 255, 255, 0.94);
-  --card-border: rgba(255, 218, 218, 0.85);
-  --card-shadow: 0 20px 50px -10px rgba(184, 50, 106, 0.12), 0 0 35px rgba(255, 218, 218, 0.8);
+  --color-primary: #cb9795;
+  --color-primary-deep: #85514f;
+  --color-secondary: #dfb6b5;
+  --color-accent: #cb9795;
 }
 
 [data-theme-preset="dark-luxury"] {

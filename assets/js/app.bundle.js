@@ -2104,43 +2104,55 @@
   });
 
   // assets/js/storage.js
-  var STORAGE_KEY = "linkpage_settings_kady_v6";
-  var LEGACY_STORAGE_KEYS = ["linkpage_settings_kady_v5", "linkpage_settings_kady_v4", "linkpage_settings_kady_v3", "linkpage_settings_kady_v2", "linkpage_settings_kady_v1", "linkpage_settings"];
+  var STORAGE_KEY = "linkpage_settings_trendy_v3";
+  var LEGACY_STORAGE_KEYS = [
+    "linkpage_settings_trendy_v2",
+    "linkpage_settings_trendy_v1",
+    "linkpage_settings_kady_v6",
+    "linkpage_settings_kady_v5",
+    "linkpage_settings_kady_v4",
+    "linkpage_settings_kady_v3",
+    "linkpage_settings_kady_v2",
+    "linkpage_settings_kady_v1",
+    "linkpage_settings"
+  ];
+  var TRENDY_LOGO_PATH = "/assets/aistudio/trendy_logo_transparent.png";
   var DEFAULT_SETTINGS = {
     brand: {
-      name: "Kady",
-      description: "Kady \u0644\u0645\u0633\u062A\u062D\u0636\u0631\u0627\u062A \u0627\u0644\u062A\u062C\u0645\u064A\u0644",
+      name: "Trendy Shop",
+      kicker: "\u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A",
+      description: "\u0648\u062C\u0647\u062A\u0643\u0650 \u0644\u0644\u0623\u0646\u0627\u0642\u0629 \u0627\u0644\u0639\u0635\u0631\u064A\u0629 \u0648\u0627\u0644\u0625\u0637\u0644\u0627\u0644\u0627\u062A \u0627\u0644\u0645\u0645\u064A\u0632\u0629 \u2014 \u062A\u0627\u0628\u0639\u064A \u0623\u062D\u062F\u062B \u0627\u0644\u062A\u0634\u0643\u064A\u0644\u0627\u062A \u0648\u062A\u0648\u0627\u0635\u0644\u064A \u0645\u0639\u0646\u0627 \u0645\u0628\u0627\u0634\u0631\u0629 \u0639\u0628\u0631 \u0645\u0646\u0635\u0627\u062A\u0646\u0627 \u0627\u0644\u0631\u0633\u0645\u064A\u0629.",
+      phone: "+20 10 21040010",
       website: ""
     },
     logo: {
-      url: "./logo.svg",
-      // Base64 data URL or external image URL
-      badgeText: "\u0646\u0634\u0637"
+      url: TRENDY_LOGO_PATH,
+      badgeText: ""
     },
     profile: {
-      avatar: "./logo.svg",
-      badge: "\u0646\u0634\u0637",
+      avatar: TRENDY_LOGO_PATH,
+      badge: "",
       verified: true
     },
     theme: {
       mode: "light",
-      // 'light', 'dark', 'custom', 'auto'
+      // 'light', 'dark', 'auto'
       preset: "clean-minimalism",
       glassmorphism: true,
-      glassBlur: "16px"
+      glassBlur: "14px"
     },
     colors: {
-      primary: "#e11d48",
-      secondary: "#f472b6",
-      background: "#FFDADA",
+      primary: "#cb9795",
+      secondary: "#dfb6b5",
+      background: "#ffeadb",
       surface: "#ffffff",
-      text: "#1f2937",
-      textSecondary: "#4b5563",
+      text: "#2d1f1f",
+      textSecondary: "#684f4e",
       buttonBg: "#ffffff",
-      buttonText: "#1f2937",
-      buttonBorder: "#FFDADA",
-      buttonHover: "#fff0f3",
-      accent: "#e11d48"
+      buttonText: "#2d1f1f",
+      buttonBorder: "#dfb6b5",
+      buttonHover: "#fff4ec",
+      accent: "#cb9795"
     },
     typography: {
       fontFamily: "Cairo",
@@ -2155,10 +2167,31 @@
     },
     links: [
       {
+        id: "l_wa",
+        platform: "WhatsApp",
+        label: "\u0648\u0627\u062A\u0633 \u0627\u0628",
+        subtitle: "+20 10 21040010 \xB7 \u0637\u0644\u0628\u0627\u062A \u0648\u0627\u0633\u062A\u0641\u0633\u0627\u0631\u0627\u062A \u0641\u0648\u0631\u064A\u0629",
+        url: "https://wa.me/201021040010",
+        enabled: true,
+        featured: true,
+        badge: ""
+      },
+      {
         id: "l_fb",
         platform: "Facebook",
-        label: "\u0641\u064A\u0633\u0628\u0648\u0643",
-        url: "https://www.facebook.com/share/1BU8LP7iX8/",
+        label: "\u0641\u064A\u0633 \u0628\u0648\u0643",
+        subtitle: "\u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A",
+        url: "https://web.facebook.com/profile.php?id=61591994186573",
+        enabled: true,
+        featured: false,
+        badge: ""
+      },
+      {
+        id: "l_ig",
+        platform: "Instagram",
+        label: "\u0627\u0646\u0633\u062A\u063A\u0631\u0627\u0645",
+        subtitle: "@trendy__shop66 \xB7 \u0623\u062D\u062F\u062B \u0627\u0644\u062A\u0634\u0643\u064A\u0644\u0627\u062A \u0648\u0627\u0644\u0642\u0637\u0639 \u0627\u0644\u0645\u062E\u062A\u0627\u0631\u0629",
+        url: "https://www.instagram.com/trendy__shop66?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==",
         enabled: true,
         featured: false,
         badge: ""
@@ -2167,145 +2200,75 @@
         id: "l_tiktok",
         platform: "TikTok",
         label: "\u062A\u064A\u0643 \u062A\u0648\u0643",
-        url: "https://www.tiktok.com/@user5079433482615?_r=1&_t=ZS-98WAJ3ILOaO",
+        subtitle: "@trendyeg1 \xB7 \u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A \u0648\u062A\u0646\u0633\u064A\u0642\u0627\u062A \u064A\u0648\u0645\u064A\u0629",
+        url: "https://www.tiktok.com/@trendyeg1?is_from_webapp=1&sender_device=pc",
         enabled: true,
         featured: false,
         badge: ""
-      },
-      {
-        id: "l_ig",
-        platform: "Instagram",
-        label: "\u0627\u0646\u0633\u062A\u0642\u0631\u0627\u0645",
-        url: "https://www.instagram.com/kdy.kady?igsh=cmM1dHBvaXp1ZGpv",
-        enabled: true,
-        featured: false,
-        badge: ""
-      },
-      {
-        id: "l_wa",
-        platform: "WhatsApp",
-        label: "\u0648\u0627\u062A\u0633 \u0627\u0628",
-        url: "https://wa.me/201005019951",
-        enabled: true,
-        featured: true,
-        badge: "\u0645\u0645\u064A\u0651\u0632"
       },
       {
         id: "l_map",
         platform: "Google Maps",
-        label: "\u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0648 \u0627\u0644\u0639\u0646\u0648\u0627\u0646",
-        url: "https://maps.app.goo.gl/c4mdKVMu5gmt5iyJ7?g_st=aw",
+        label: "\u0627\u0644\u0639\u0646\u0648\u0627\u0646",
+        subtitle: "\u0627\u0644\u0627\u062A\u062C\u0627\u0647\u0627\u062A \u0648\u0627\u0644\u0645\u0648\u0642\u0639 \u0639\u0628\u0631 \u062E\u0631\u0627\u0626\u0637 \u062C\u0648\u062C\u0644",
+        url: "https://maps.app.goo.gl/3mDpUtWZTbQUMs136",
         enabled: true,
         featured: false,
-        badge: "\u0627\u0644\u0645\u0648\u0642\u0639"
+        badge: ""
       }
     ],
     seo: {
-      metaTitle: "Kady | \u0644\u0645\u0633\u062A\u062D\u0636\u0631\u0627\u062A \u0627\u0644\u062A\u062C\u0645\u064A\u0644",
-      metaDescription: "\u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0640 Kady \u0644\u0645\u0633\u062A\u062D\u0636\u0631\u0627\u062A \u0627\u0644\u062A\u062C\u0645\u064A\u0644 - \u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627 \u0639\u0628\u0631 \u0641\u064A\u0633\u0628\u0648\u0643\u060C \u062A\u064A\u0643 \u062A\u0648\u0643\u060C \u0625\u0646\u0633\u062A\u063A\u0631\u0627\u0645\u060C \u0648\u0627\u062A\u0633\u0627\u0628\u060C \u0648\u0645\u0648\u0642\u0639\u0646\u0627.",
-      keywords: "Kady, \u0643\u0627\u062F\u064A, \u0645\u0633\u062A\u062D\u0636\u0631\u0627\u062A \u062A\u062C\u0645\u064A\u0644, \u062A\u062C\u0645\u064A\u0644, \u0639\u0646\u0627\u064A\u0629 \u0628\u0627\u0644\u0628\u0634\u0631\u0629, cosmetics, beauty"
+      metaTitle: "Trendy Shop | \u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A",
+      metaDescription: "\u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A (Trendy Shop) - \u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627 \u0639\u0628\u0631 \u0648\u0627\u062A\u0633 \u0627\u0628\u060C \u0641\u064A\u0633 \u0628\u0648\u0643\u060C \u0627\u0646\u0633\u062A\u063A\u0631\u0627\u0645\u060C \u062A\u064A\u0643 \u062A\u0648\u0643\u060C \u0623\u0648 \u062A\u0641\u0636\u0644 \u0628\u0632\u064A\u0627\u0631\u062A\u0646\u0627.",
+      keywords: "Trendy Shop, \u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A, \u062A\u0631\u064A\u0646\u062F\u064A \u0634\u0648\u0628, \u0623\u0632\u064A\u0627\u0621, \u062A\u0633\u0648\u0642, \u0645\u0644\u0627\u0628\u0633, \u0645\u0635\u0631"
     },
     qr: {
-      color: "#881337",
+      color: "#85514f",
       bgColor: "#ffffff",
       showLogo: true
     }
   };
   var inMemorySettings = null;
+  function cloneDefaults() {
+    return JSON.parse(JSON.stringify(DEFAULT_SETTINGS));
+  }
+  function isLegacyBrandPayload(parsed) {
+    const brandName = parsed?.brand?.name || "";
+    const hasOldMapLabel = Array.isArray(parsed?.links) && parsed.links.some((l) => l.label === "\u0645\u0648\u0642\u0639 \u0627\u0644\u0645\u062A\u062C\u0631 \u0639\u0644\u0649 \u0627\u0644\u062E\u0631\u064A\u0637\u0629");
+    return brandName === "Kady" || brandName.includes("El Doctor") || parsed?.colors?.background === "#FFDADA" || parsed?.colors?.background === "#b8326a" || hasOldMapLabel;
+  }
   function mergeWithDefaults(parsed) {
-    if (!parsed || typeof parsed !== "object") return { ...DEFAULT_SETTINGS };
+    if (!parsed || typeof parsed !== "object" || isLegacyBrandPayload(parsed)) {
+      return cloneDefaults();
+    }
+    const defaults = cloneDefaults();
     const merged = {
-      ...DEFAULT_SETTINGS,
+      ...defaults,
       ...parsed,
-      brand: { ...DEFAULT_SETTINGS.brand, ...parsed.brand || {} },
-      logo: { ...DEFAULT_SETTINGS.logo, ...parsed.logo || {} },
-      profile: { ...DEFAULT_SETTINGS.profile, ...parsed.profile || {} },
-      theme: { ...DEFAULT_SETTINGS.theme, ...parsed.theme || {} },
-      colors: { ...DEFAULT_SETTINGS.colors, ...parsed.colors || {} },
-      typography: { ...DEFAULT_SETTINGS.typography, ...parsed.typography || {} },
-      seo: { ...DEFAULT_SETTINGS.seo, ...parsed.seo || {} },
-      auth: { ...DEFAULT_SETTINGS.auth, ...parsed.auth || {} },
-      qr: { ...DEFAULT_SETTINGS.qr, ...parsed.qr || {} }
+      brand: { ...defaults.brand, ...parsed.brand || {} },
+      logo: { ...defaults.logo, ...parsed.logo || {} },
+      profile: { ...defaults.profile, ...parsed.profile || {} },
+      theme: { ...defaults.theme, ...parsed.theme || {} },
+      colors: { ...defaults.colors, ...parsed.colors || {} },
+      typography: { ...defaults.typography, ...parsed.typography || {} },
+      seo: { ...defaults.seo, ...parsed.seo || {} },
+      auth: { ...defaults.auth, ...parsed.auth || {} },
+      qr: { ...defaults.qr, ...parsed.qr || {} },
+      links: Array.isArray(parsed.links) && parsed.links.length > 0 ? parsed.links : defaults.links
     };
-    merged.brand.name = "Kady";
-    merged.brand.description = "Kady \u0644\u0645\u0633\u062A\u062D\u0636\u0631\u0627\u062A \u0627\u0644\u062A\u062C\u0645\u064A\u0644";
-    merged.brand.website = "";
-    if (!parsed.colors || parsed.colors.background !== "#FFDADA" || parsed.colors.background === "#b8326a") {
-      merged.colors = { ...DEFAULT_SETTINGS.colors };
+    const isStaleLogo = (val) => !val || val.includes("eldoctor_logo") || val.includes("el doctor logo") || val.includes("748306877_") || val.includes("image_faf14e8f");
+    if (isStaleLogo(merged.logo.url)) {
+      merged.logo.url = TRENDY_LOGO_PATH;
     }
-    if (!merged.logo.url || merged.logo.url.includes("eldoctor_logo") || merged.logo.url.includes("el doctor logo")) {
-      merged.logo.url = "./logo.svg";
-    }
-    if (!merged.profile.avatar || merged.profile.avatar.includes("eldoctor_logo") || merged.profile.avatar.includes("el doctor logo")) {
-      merged.profile.avatar = "./logo.svg";
-    }
-    merged.links = [
-      {
-        id: "l_fb",
-        platform: "Facebook",
-        label: "\u0641\u064A\u0633\u0628\u0648\u0643",
-        url: "https://www.facebook.com/share/1BU8LP7iX8/",
-        enabled: true,
-        featured: false,
-        badge: ""
-      },
-      {
-        id: "l_tiktok",
-        platform: "TikTok",
-        label: "\u062A\u064A\u0643 \u062A\u0648\u0643",
-        url: "https://www.tiktok.com/@user5079433482615?_r=1&_t=ZS-98WAJ3ILOaO",
-        enabled: true,
-        featured: false,
-        badge: ""
-      },
-      {
-        id: "l_ig",
-        platform: "Instagram",
-        label: "\u0627\u0646\u0633\u062A\u0642\u0631\u0627\u0645",
-        url: "https://www.instagram.com/kdy.kady?igsh=cmM1dHBvaXp1ZGpv",
-        enabled: true,
-        featured: false,
-        badge: ""
-      },
-      {
-        id: "l_wa",
-        platform: "WhatsApp",
-        label: "\u0648\u0627\u062A\u0633 \u0627\u0628",
-        url: "https://wa.me/201005019951",
-        enabled: true,
-        featured: true,
-        badge: "\u0645\u0645\u064A\u0651\u0632"
-      },
-      {
-        id: "l_map",
-        platform: "Google Maps",
-        label: "\u0627\u0644\u0645\u0648\u0642\u0639 \u0627\u0648 \u0627\u0644\u0639\u0646\u0648\u0627\u0646",
-        url: "https://maps.app.goo.gl/c4mdKVMu5gmt5iyJ7?g_st=aw",
-        enabled: true,
-        featured: false,
-        badge: "\u0627\u0644\u0645\u0648\u0642\u0639"
-      }
-    ];
-    if (Array.isArray(parsed.links)) {
-      merged.links = merged.links.map((link) => {
-        if (link.url && link.url.includes("NY5xavsZAmNnnoyA8")) {
-          return { ...link, url: "https://maps.app.goo.gl/c4mdKVMu5gmt5iyJ7?g_st=aw" };
-        }
-        return link;
-      });
+    if (isStaleLogo(merged.profile.avatar)) {
+      merged.profile.avatar = TRENDY_LOGO_PATH;
     }
     return merged;
   }
   function loadSettings() {
     let loadedRaw = null;
     try {
-      let data = localStorage.getItem(STORAGE_KEY);
-      if (!data) {
-        for (const key of LEGACY_STORAGE_KEYS) {
-          data = localStorage.getItem(key);
-          if (data) break;
-        }
-      }
+      const data = localStorage.getItem(STORAGE_KEY);
       if (data) loadedRaw = data;
     } catch (e) {
       console.warn("LocalStorage read restricted:", e);
@@ -2320,8 +2283,8 @@
     }
     if (!loadedRaw) {
       try {
-        if (window.name && window.name.startsWith("linkpage_data:")) {
-          loadedRaw = window.name.substring("linkpage_data:".length);
+        if (window.name && window.name.startsWith("linkpage_data_trendy:")) {
+          loadedRaw = window.name.substring("linkpage_data_trendy:".length);
         }
       } catch (e) {
         console.warn("window.name read restricted:", e);
@@ -2337,7 +2300,35 @@
         console.error("Error parsing stored settings:", e);
       }
     }
-    return inMemorySettings ? { ...inMemorySettings } : { ...DEFAULT_SETTINGS };
+    try {
+      LEGACY_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
+    } catch (e) {
+    }
+    return inMemorySettings ? JSON.parse(JSON.stringify(inMemorySettings)) : cloneDefaults();
+  }
+  function saveSettings(settings) {
+    inMemorySettings = JSON.parse(JSON.stringify(settings));
+    const jsonStr = JSON.stringify(settings);
+    try {
+      localStorage.setItem(STORAGE_KEY, jsonStr);
+    } catch (e) {
+      console.warn("LocalStorage save restricted:", e);
+    }
+    try {
+      sessionStorage.setItem(STORAGE_KEY, jsonStr);
+    } catch (e) {
+      console.warn("SessionStorage save restricted:", e);
+    }
+    try {
+      window.name = "linkpage_data_trendy:" + jsonStr;
+    } catch (e) {
+      console.warn("window.name save restricted:", e);
+    }
+    try {
+      window.dispatchEvent(new CustomEvent("linkpage:settingsUpdated", { detail: settings }));
+    } catch (e) {
+    }
+    return true;
   }
 
   // assets/js/icons.js
@@ -2479,7 +2470,7 @@
     grip: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="5" r="1"/><circle cx="9" cy="12" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="19" r="1"/></svg>`,
     check: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
     externalLink: `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`,
-    verified: `<svg viewBox="0 0 24 24" width="18" height="18" fill="#38bdf8" stroke="none"><path d="M12 2L15.09 3.26L18.36 2.76L19.88 5.74L23 7L22.5 10.33L24 13.26L21.82 15.82L21.32 19.09L18.05 19.59L16.53 22.57L13.41 21.31L10.48 22.83L8.3 20.27L5.03 19.77L4.53 16.5L1.45 15.24L1.95 11.91L0.43 8.98L2.61 6.42L3.11 3.15L6.38 2.65L7.9 0.33L11.02 1.59L12 2Z"/><path d="M9.5 12L11 13.5L15 9.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    verified: `<svg viewBox="0 0 24 24" width="18" height="18" fill="#85514f" stroke="none"><path d="M12 2L15.09 3.26L18.36 2.76L19.88 5.74L23 7L22.5 10.33L24 13.26L21.82 15.82L21.32 19.09L18.05 19.59L16.53 22.57L13.41 21.31L10.48 22.83L8.3 20.27L5.03 19.77L4.53 16.5L1.45 15.24L1.95 11.91L0.43 8.98L2.61 6.42L3.11 3.15L6.38 2.65L7.9 0.33L11.02 1.59L12 2Z"/><path d="M9.5 12L11 13.5L15 9.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
     sun: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`,
     moon: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
     download: `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`,
@@ -2674,19 +2665,23 @@
   // assets/js/preview.js
   function renderPreview(settings, containerElement) {
     if (!containerElement || !settings) return;
-    applyThemeStyles(settings, containerElement);
-    const { brand, logo, profile, links, typography } = settings;
-    let avatarSrc = profile && profile.avatar || "./logo.svg";
-    if (avatarSrc.includes("eldoctor_logo") || avatarSrc.includes("el doctor logo")) {
-      avatarSrc = "./logo.svg";
+    applyThemeStyles(settings);
+    const { brand, logo, profile, links } = settings;
+    const isStaleLogo = (val) => val.includes("eldoctor_logo") || val.includes("el doctor logo") || val.includes("748306877_") || val.includes("image_faf14e8f");
+    let avatarSrc = profile && profile.avatar || TRENDY_LOGO_PATH;
+    if (isStaleLogo(avatarSrc)) {
+      avatarSrc = TRENDY_LOGO_PATH;
     } else if (!avatarSrc.startsWith("http") && !avatarSrc.startsWith("data:") && !avatarSrc.startsWith("/") && !avatarSrc.startsWith("assets/") && !avatarSrc.startsWith(".")) {
       avatarSrc = "./" + avatarSrc;
     }
     let logoSrc = logo ? logo.url : "";
-    if (logoSrc.includes("eldoctor_logo") || logoSrc.includes("el doctor logo")) {
-      logoSrc = "./logo.svg";
+    if (isStaleLogo(logoSrc)) {
+      logoSrc = TRENDY_LOGO_PATH;
     }
-    const activeLinks = (links || []).filter((l) => l.enabled && l.platform !== "Website" && !(l.url && l.url.includes("doctor.drugza.net")));
+    const activeLinks = (links || []).filter(
+      (l) => l.enabled && l.platform !== "Website" && !(l.url && l.url.includes("doctor.drugza.net"))
+    );
+    const channelCountText = `${String(activeLinks.length).padStart(2, "0")} \u0642\u0646\u0648\u0627\u062A`;
     let linksHtml = "";
     if (activeLinks.length === 0) {
       linksHtml = `
@@ -2697,67 +2692,107 @@
     `;
     } else {
       linksHtml = activeLinks.map((link, idx) => {
-        const isFeatured = link.featured;
-        let platformIcon = getPlatformIcon(link.platform);
+        const isFeatured = Boolean(link.featured);
+        const platformIcon = getPlatformIcon(link.platform);
         const isTelOrMailto = link.url && (link.url.startsWith("tel:") || link.url.startsWith("mailto:"));
         const staggerClass = `stagger-${idx % 7 + 1}`;
+        const subText = link.subtitle || link.badge || "";
         return `
-        <a href="${escapeHtml(link.url)}" 
-           ${isTelOrMailto ? "" : 'target="_blank" rel="noopener noreferrer"'} 
-           class="link-card ${isFeatured ? "link-card-featured" : ""} has-ripple animate-slide-up ${staggerClass}"
-           data-link-id="${link.id}">
-          <div class="link-card-icon">
-            ${platformIcon}
-          </div>
-          <div class="link-card-content">
-            <span class="link-card-label">${escapeHtml(link.label || link.platform)}</span>
-            ${link.badge ? `<span class="link-card-badge">${escapeHtml(link.badge)}</span>` : ""}
-          </div>
-          <span class="link-card-arrow">${isTelOrMailto ? platformIcon : UI_ICONS.externalLink}</span>
-        </a>
-      `;
+          <a href="${escapeHtml(link.url)}"
+             ${isTelOrMailto ? "" : 'target="_blank" rel="noopener noreferrer"'}
+             class="link-card ${isFeatured ? "link-card-featured" : ""} has-ripple animate-slide-up ${staggerClass}"
+             data-link-id="${escapeHtml(link.id)}">
+            <div class="link-card-icon">
+              ${platformIcon}
+            </div>
+            <div class="link-card-content">
+              <span class="link-card-label">${escapeHtml(link.label || link.platform)}</span>
+              ${subText ? `<span class="link-card-subtitle">${escapeHtml(subText)}</span>` : ""}
+            </div>
+            <span class="link-card-arrow">${isTelOrMailto ? platformIcon : UI_ICONS.externalLink}</span>
+          </a>
+        `;
       }).join("");
     }
+    const brandPhone = brand?.phone || "+20 10 21040010";
+    const brandKicker = brand?.kicker || "\u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A \u0627\u0644\u0631\u0633\u0645\u064A";
     containerElement.innerHTML = `
-    <div class="profile-hero">
-      <div class="avatar-container">
-        <img src="${escapeHtml(avatarSrc)}" alt="${escapeHtml(brand.name)}" class="profile-avatar" onerror="this.onerror=null; this.src='./logo.svg';" />
-        ${logoSrc && logoSrc !== avatarSrc ? `
-          <div class="brand-logo-badge">
-            <img src="${escapeHtml(logoSrc)}" alt="Logo" />
+    <div class="boutique-stack">
+      <section class="profile-hero">
+        <div class="profile-hero-top">
+          <div class="avatar-container">
+            <img src="${escapeHtml(avatarSrc)}"
+                 alt="${escapeHtml(brand.name || "Trendy Shop")}"
+                 class="profile-avatar"
+                 referrerpolicy="no-referrer"
+                 onerror="this.onerror=null; this.src='./logo.svg';" />
+            ${logoSrc && logoSrc !== avatarSrc ? `
+              <div class="brand-logo-badge">
+                <img src="${escapeHtml(logoSrc)}" alt="Brand Logo" referrerpolicy="no-referrer" onerror="this.style.display='none';" />
+              </div>
+            ` : ""}
           </div>
-        ` : ""}
-      </div>
 
-      <div class="profile-identity">
-        <div class="brand-title-row">
-          <h1 class="profile-name">${escapeHtml(brand.name || "Your Name")}</h1>
-          ${profile.verified ? `<span class="verified-badge" title="Verified Profile">${UI_ICONS.verified}</span>` : ""}
+          <div class="profile-identity">
+            <span class="brand-kicker">${escapeHtml(brandKicker)}</span>
+            <div class="brand-title-row">
+              <h1 class="profile-name">${escapeHtml(brand.name || "Trendy Shop")}</h1>
+              ${profile.verified ? `<span class="verified-badge" title="\u062D\u0633\u0627\u0628 \u0631\u0633\u0645\u064A \u0645\u0648\u062B\u0642">${UI_ICONS.verified}</span>` : ""}
+            </div>
+            ${brand.description ? `<p class="profile-bio">${escapeHtml(brand.description)}</p>` : ""}
+            ${brand.website ? `
+              <a href="${escapeHtml(brand.website)}" target="_blank" rel="noopener noreferrer" class="website-link-row">
+                <span>${escapeHtml(brand.website.replace(/^https?:\/\//, ""))}</span>
+                ${UI_ICONS.externalLink}
+              </a>
+            ` : ""}
+          </div>
         </div>
-        
-        ${brand.description ? `<p class="profile-bio">${escapeHtml(brand.description)}</p>` : ""}
-        
-        ${brand.website ? `
-          <a href="${escapeHtml(brand.website)}" target="_blank" rel="noopener noreferrer" class="website-pill-btn">
-            ${logoSrc || avatarSrc ? `<img src="${escapeHtml(logoSrc || avatarSrc)}" alt="Website Logo" style="width: 20px; height: 20px; object-fit: contain; border-radius: 4px; background: #ffffff; padding: 2px;" onerror="this.onerror=null; this.src='./logo.svg';" />` : getPlatformIcon("Website")}
-            <span>${escapeHtml(brand.website.replace(/^https?:\/\//, ""))}</span>
-            <span style="opacity: 0.7;">${UI_ICONS.externalLink}</span>
-          </a>
-        ` : ""}
 
-        ${profile.badge ? `
-          <div class="profile-status-pill">
-            <span class="status-dot"></span>
-            <span>${escapeHtml(profile.badge)}</span>
+        <div style="width: 100%; display: flex; flex-direction: column; gap: 10px;">
+          <div class="boutique-meta-line">
+            <span>\u0623\u0632\u064A\u0627\u0621 \u0648\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062A</span>
+            <span aria-hidden="true">\xB7</span>
+            <span>\u0637\u0644\u0628\u0627\u062A \u0648\u0627\u062A\u0633\u0627\u0628 \u0645\u0628\u0627\u0634\u0631\u0629</span>
+            <span aria-hidden="true">\xB7</span>
+            <span>\u062A\u062D\u062F\u064A\u062B\u0627\u062A \u064A\u0648\u0645\u064A\u0629</span>
           </div>
-        ` : ""}
-      </div>
-    </div>
 
-    <div class="links-list">
-      ${linksHtml}
+          <div class="boutique-direct-line">
+            <span class="boutique-phone-num">${escapeHtml(brandPhone)}</span>
+            <button type="button" class="boutique-copy-phone-btn" data-copy-phone="${escapeHtml(brandPhone)}">
+              ${UI_ICONS.copy}
+              <span>\u0646\u0633\u062E \u0627\u0644\u0631\u0642\u0645</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="channels-column">
+        <div class="channels-header">
+          <h2 class="channels-title">\u0627\u0644\u0642\u0646\u0648\u0627\u062A \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0644\u0645\u062A\u062C\u0631</h2>
+          <span class="channels-count">${channelCountText}</span>
+        </div>
+
+        <div class="links-list">
+          ${linksHtml}
+        </div>
+      </section>
     </div>
   `;
+    const copyPhoneBtn = containerElement.querySelector("[data-copy-phone]");
+    if (copyPhoneBtn) {
+      copyPhoneBtn.addEventListener("click", async () => {
+        const phone = copyPhoneBtn.getAttribute("data-copy-phone") || "+20 10 21040010";
+        const cleanPhone = phone.replace(/\s+/g, "");
+        const ok = await copyToClipboard(cleanPhone);
+        if (ok) {
+          showToast("\u062A\u0645 \u0646\u0633\u062E \u0631\u0642\u0645 \u0627\u0644\u0648\u0627\u062A\u0633\u0627\u0628 \u0628\u0646\u062C\u0627\u062D!", "success");
+        } else {
+          showToast("\u062A\u0639\u0630\u0631 \u0646\u0633\u062E \u0627\u0644\u0631\u0642\u0645", "error");
+        }
+      });
+    }
     containerElement.querySelectorAll(".has-ripple").forEach((btn) => {
       btn.addEventListener("click", function(e) {
         const circle = document.createElement("span");
@@ -2774,7 +2809,7 @@
       });
     });
   }
-  function applyThemeStyles(settings, containerElement) {
+  function applyThemeStyles(settings) {
     const root = document.documentElement;
     const { theme, colors, typography } = settings;
     let activeMode = theme.mode;
@@ -2792,16 +2827,33 @@
     } else {
       root.setAttribute("dir", "ltr");
     }
-    if (colors) {
+    const customColorProps = [
+      "--color-primary",
+      "--color-secondary",
+      "--color-accent",
+      "--color-bg",
+      "--color-bg-gradient",
+      "--color-surface",
+      "--card-bg",
+      "--color-text",
+      "--btn-bg",
+      "--btn-text",
+      "--btn-border",
+      "--color-border",
+      "--btn-hover"
+    ];
+    if (activeMode === "dark") {
+      customColorProps.forEach((prop) => root.style.removeProperty(prop));
+    } else if (colors) {
       if (colors.primary) root.style.setProperty("--color-primary", colors.primary);
       if (colors.secondary) root.style.setProperty("--color-secondary", colors.secondary);
       if (colors.accent) root.style.setProperty("--color-accent", colors.accent);
       if (colors.background) {
         root.style.setProperty("--color-bg", colors.background);
-        if (colors.background.toLowerCase() === "#ffdada") {
-          root.style.setProperty("--color-bg-gradient", "linear-gradient(135deg, #FFDADA 0%, #fff0f3 50%, #fcd6df 100%)");
+        if (colors.background.toLowerCase() === "#ffeadb") {
+          root.style.setProperty("--color-bg-gradient", "linear-gradient(150deg, #ffeadb 0%, #fff5ee 52%, #f8e2d6 100%)");
         } else {
-          root.style.setProperty("--color-bg-gradient", `linear-gradient(135deg, ${colors.background} 0%, #ffffff 100%)`);
+          root.style.setProperty("--color-bg-gradient", `linear-gradient(150deg, ${colors.background} 0%, #ffffff 100%)`);
         }
       }
       if (colors.surface) {
@@ -2818,7 +2870,7 @@
       if (colors.buttonHover) root.style.setProperty("--btn-hover", colors.buttonHover);
     }
     if (typography.fontFamily) {
-      root.style.setProperty("--font-family-base", `'${typography.fontFamily}', sans-serif`);
+      root.style.setProperty("--font-family-base", `'${typography.fontFamily}', 'Cairo', sans-serif`);
       loadGoogleFont(typography.fontFamily);
     }
     if (typography.fontSize === "small") {
@@ -2841,24 +2893,25 @@
   }
 
   // assets/js/app.js
+  var currentSettings = null;
   document.addEventListener("DOMContentLoaded", () => {
     initPublicPage();
   });
   function initPublicPage() {
     const container = document.getElementById("public-profile-card");
     if (!container) return;
-    let settings = loadSettings();
-    updateSeoTags(settings);
-    renderPreview(settings, container);
+    currentSettings = loadSettings();
+    updateSeoTags(currentSettings);
+    renderPreview(currentSettings, container);
     const refreshPublicPage = () => {
-      settings = loadSettings();
-      updateSeoTags(settings);
-      renderPreview(settings, container);
+      currentSettings = loadSettings();
+      updateSeoTags(currentSettings);
+      renderPreview(currentSettings, container);
     };
     window.addEventListener("linkpage:settingsUpdated", (e) => {
-      settings = e.detail || loadSettings();
-      updateSeoTags(settings);
-      renderPreview(settings, container);
+      currentSettings = e.detail || loadSettings();
+      updateSeoTags(currentSettings);
+      renderPreview(currentSettings, container);
     });
     window.addEventListener("storage", refreshPublicPage);
     window.addEventListener("focus", refreshPublicPage);
@@ -2870,7 +2923,7 @@
     if (settings.seo.metaTitle) {
       document.title = settings.seo.metaTitle;
     } else if (settings.brand.name) {
-      document.title = `${settings.brand.name} | Links`;
+      document.title = `${settings.brand.name} | \u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A`;
     }
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc && settings.seo.metaDescription) {
@@ -2891,7 +2944,7 @@
       copyBtn.addEventListener("click", async () => {
         const success = await copyToClipboard(currentUrl);
         if (success) {
-          showToast("\u062A\u0645 \u0646\u0633\u062E \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0646\u062C\u0627\u062D!", "success");
+          showToast("\u062A\u0645 \u0646\u0633\u062E \u0631\u0627\u0628\u0637 \u0627\u0644\u0635\u0641\u062D\u0629 \u0628\u0646\u062C\u0627\u062D!", "success");
         } else {
           showToast("\u062A\u0639\u0630\u0631 \u0646\u0633\u062E \u0627\u0644\u0631\u0627\u0628\u0637 \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B", "error");
         }
@@ -2903,7 +2956,7 @@
           try {
             await navigator.share({
               title: document.title,
-              text: "\u062A\u0639\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0640 Kady \u0644\u0645\u0633\u062A\u062D\u0636\u0631\u0627\u062A \u0627\u0644\u062A\u062C\u0645\u064A\u0644!",
+              text: "\u062A\u0635\u0641\u062D \u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A (Trendy Shop)!",
               url: currentUrl
             });
           } catch (err) {
@@ -2925,16 +2978,22 @@
       themeToggleBtn.addEventListener("click", () => {
         const currentTheme = document.documentElement.getAttribute("data-theme");
         const newTheme = currentTheme === "dark" ? "light" : "dark";
-        document.documentElement.setAttribute("data-theme", newTheme);
-        showToast(newTheme === "dark" ? "\u062A\u0645 \u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0644\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064A\u0644\u064A" : "\u062A\u0645 \u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0644\u0644\u0648\u0636\u0639 \u0627\u0644\u0635\u0628\u0627\u062D\u064A", "info");
+        if (currentSettings) {
+          currentSettings.theme.mode = newTheme;
+          applyThemeStyles(currentSettings);
+          saveSettings(currentSettings);
+        } else {
+          document.documentElement.setAttribute("data-theme", newTheme);
+        }
+        showToast(newTheme === "dark" ? "\u062A\u0645 \u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0644\u0644\u0648\u0636\u0639 \u0627\u0644\u0644\u064A\u0644\u064A" : "\u062A\u0645 \u0627\u0644\u062A\u0628\u062F\u064A\u0644 \u0644\u0644\u0648\u0636\u0639 \u0627\u0644\u0646\u0647\u0627\u0631\u064A", "info");
       });
     }
   }
   function fallbackShareModal(url) {
     showModal({
-      title: "\u0645\u0634\u0627\u0631\u0643\u0629 \u0631\u0627\u0628\u0637 Kady",
+      title: "\u0645\u0634\u0627\u0631\u0643\u0629 \u0631\u0627\u0628\u0637 Trendy Shop",
       content: `
-      <p style="margin-bottom: 12px; dir: rtl; text-align: right;">\u0634\u0627\u0631\u0643 \u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0640 Kady \u0645\u0639 \u0623\u0635\u062F\u0642\u0627\u0626\u0643 \u0623\u0648 \u0639\u0645\u0644\u0627\u0626\u0643:</p>
+      <p style="margin-bottom: 12px; direction: rtl; text-align: right;">\u0634\u0627\u0631\u0643 \u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A \u0645\u0639 \u0623\u0635\u062F\u0642\u0627\u0626\u0643 \u0623\u0648 \u0639\u0645\u0644\u0627\u0626\u0643:</p>
       <div style="display: flex; gap: 8px;">
         <input type="text" readonly value="${url}" class="form-input" id="share-modal-input" />
         <button class="btn btn-primary" id="share-modal-copy-btn">${UI_ICONS.copy} \u0646\u0633\u062E</button>
@@ -2956,20 +3015,21 @@
     }, 50);
   }
   function openQrModal(url) {
+    const logoForQr = currentSettings?.profile?.avatar || TRENDY_LOGO_PATH;
     showModal({
-      title: "\u0631\u0645\u0632 QR \u0644\u0640 Kady",
+      title: "\u0631\u0645\u0632 QR \u0644\u0640 Trendy Shop",
       content: `
       <div style="display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 10px 0;">
-        <p style="text-align: center; font-size: 0.95rem; color: var(--color-text-secondary); dir: rtl;">\u0627\u0645\u0633\u062D \u0631\u0645\u0632 QR \u0628\u0627\u0633\u062A\u062E\u062F\u0627\u0645 \u0643\u0627\u0645\u064A\u0631\u0627 \u0647\u0627\u062A\u0641\u0643 \u0644\u0641\u062A\u062D \u0635\u0641\u062D\u0629 Kady \u0645\u0628\u0627\u0634\u0631\u0629.</p>
+        <p style="text-align: center; font-size: 0.95rem; color: var(--color-text-secondary); direction: rtl;">\u0627\u0645\u0633\u062D \u0631\u0645\u0632 QR \u0628\u0627\u0633\u062A\u062E\u062F\u0627\u0645 \u0643\u0627\u0645\u064A\u0631\u0627 \u0647\u0627\u062A\u0641\u0643 \u0644\u0641\u062A\u062D \u0635\u0641\u062D\u0629 \u0645\u062A\u062C\u0631 \u062A\u0631\u064A\u0646\u062F\u064A \u0645\u0628\u0627\u0634\u0631\u0629.</p>
         <div style="display: flex; align-items: center; gap: 8px; margin-top: 2px;">
-          <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-text);">\u0644\u0648\u0646 \u0627\u0644\u0640 QR:</span>
-          <button class="qr-color-btn" data-color="#881337" style="width: 26px; height: 26px; border-radius: 50%; background: #881337; border: 2px solid #ffffff; box-shadow: 0 0 0 2px #881337; cursor: pointer;" title="\u0639\u0646\u0627\u0628\u064A \u0641\u0627\u062E\u0631"></button>
-          <button class="qr-color-btn" data-color="#e11d48" style="width: 26px; height: 26px; border-radius: 50%; background: #e11d48; border: 2px solid #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2); cursor: pointer;" title="\u0648\u0631\u062F\u064A \u0643\u0644\u0627\u0633\u064A\u0643\u064A"></button>
-          <button class="qr-color-btn" data-color="#db2777" style="width: 26px; height: 26px; border-radius: 50%; background: #db2777; border: 2px solid #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2); cursor: pointer;" title="\u0641\u0648\u0634\u064A\u0627 \u0623\u0646\u064A\u0642"></button>
-          <button class="qr-color-btn" data-color="#1f2937" style="width: 26px; height: 26px; border-radius: 50%; background: #1f2937; border: 2px solid #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2); cursor: pointer;" title="\u0623\u0633\u0648\u062F \u0623\u0646\u064A\u0642"></button>
-          <input type="color" id="qr-custom-color-picker" value="#881337" style="width: 28px; height: 28px; border: none; border-radius: 50%; cursor: pointer; padding: 0; background: transparent;" title="\u062A\u062E\u0635\u064A\u0635 \u0627\u0644\u0644\u0648\u0646" />
+          <span style="font-size: 0.85rem; font-weight: 600; color: var(--color-text);">\u0644\u0648\u0646 \u0627\u0644\u0631\u0645\u0632:</span>
+          <button class="qr-color-btn" data-color="#85514f" style="width: 26px; height: 26px; border-radius: 50%; background: #85514f; border: 2px solid #ffffff; box-shadow: 0 0 0 2px #85514f; cursor: pointer;" title="\u0631\u0648\u0632 \u062F\u0627\u0643\u0646 \u062A\u0631\u064A\u0646\u062F\u064A"></button>
+          <button class="qr-color-btn" data-color="#cb9795" style="width: 26px; height: 26px; border-radius: 50%; background: #cb9795; border: 2px solid #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2); cursor: pointer;" title="\u0648\u0631\u062F\u064A \u062A\u0631\u064A\u0646\u062F\u064A"></button>
+          <button class="qr-color-btn" data-color="#5c3534" style="width: 26px; height: 26px; border-radius: 50%; background: #5c3534; border: 2px solid #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2); cursor: pointer;" title="\u0628\u0646\u064A \u0643\u0627\u0643\u0627\u0648 \u0641\u0627\u062E\u0631"></button>
+          <button class="qr-color-btn" data-color="#2d1f1f" style="width: 26px; height: 26px; border-radius: 50%; background: #2d1f1f; border: 2px solid #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.2); cursor: pointer;" title="\u062F\u0627\u0643\u0646 \u0643\u0644\u0627\u0633\u064A\u0643\u064A"></button>
+          <input type="color" id="qr-custom-color-picker" value="#85514f" style="width: 28px; height: 28px; border: none; border-radius: 50%; cursor: pointer; padding: 0; background: transparent;" title="\u062A\u062E\u0635\u064A\u0635 \u0627\u0644\u0644\u0648\u0646" />
         </div>
-        <div style="background: #ffffff; padding: 16px; border-radius: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.12); display: flex; justify-content: center; align-items: center; border: 2px solid #FFDADA;">
+        <div style="background: #ffffff; padding: 16px; border-radius: 18px; box-shadow: 0 8px 25px rgba(133,81,79,0.12); display: flex; justify-content: center; align-items: center; border: 1.5px solid #dfb6b5;">
           <canvas id="qr-modal-canvas"></canvas>
         </div>
         <button class="btn btn-secondary btn-sm" id="btn-download-qr" style="gap: 8px;">
@@ -2982,7 +3042,7 @@
       onConfirm: () => true
     });
     setTimeout(() => {
-      let selectedColor = "#881337";
+      let selectedColor = "#85514f";
       const canvas = document.getElementById("qr-modal-canvas");
       const updateQr = () => {
         if (canvas) {
@@ -2990,14 +3050,14 @@
             color: selectedColor,
             bgColor: "#ffffff",
             showLogo: true,
-            logoUrl: "./logo.svg"
+            logoUrl: logoForQr
           });
         }
       };
       updateQr();
       document.querySelectorAll(".qr-color-btn").forEach((btn) => {
         btn.addEventListener("click", (e) => {
-          selectedColor = e.currentTarget.getAttribute("data-color") || "#881337";
+          selectedColor = e.currentTarget.getAttribute("data-color") || "#85514f";
           document.querySelectorAll(".qr-color-btn").forEach((b) => b.style.boxShadow = "0 1px 3px rgba(0,0,0,0.2)");
           e.currentTarget.style.boxShadow = `0 0 0 2px ${selectedColor}`;
           updateQr();
@@ -3014,7 +3074,7 @@
       if (downloadBtn && canvas) {
         downloadBtn.addEventListener("click", () => {
           const link = document.createElement("a");
-          link.download = "kady-cosmetics-qr-code.png";
+          link.download = "trendy-shop-qr-code.png";
           link.href = canvas.toDataURL("image/png");
           link.click();
           showToast("\u062A\u0645 \u062A\u062D\u0645\u064A\u0644 \u0635\u0648\u0631\u0629 \u0631\u0645\u0632 QR \u0628\u0646\u062C\u0627\u062D!", "success");
