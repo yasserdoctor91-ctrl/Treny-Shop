@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Trendy Shop | إدارة وتخصيص الصفحة</title>
+  <title>Link Page Customization Editor</title>
   
   <!-- Favicon SVG -->
   <link rel="icon" type="image/svg+xml" href="./logo.svg" />
@@ -11,7 +11,7 @@
   <!-- Google Fonts Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Modular CSS Stylesheets -->
   <link rel="stylesheet" href="./assets/css/variables.css" />
@@ -100,7 +100,7 @@
           <div>
             <label class="form-label" style="margin-bottom: 8px;">صورة الملف الشخصي (Profile Photo PNG / Image)</label>
             <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 10px;">
-              <img id="avatar-preview-img" src="" alt="Avatar" style="width: 60px; height: 60px; border-radius: 14px; object-fit: contain; background: transparent; padding: 4px; border: 1px solid var(--color-border);" />
+              <img id="avatar-preview-img" src="" alt="Avatar" style="width: 60px; height: 60px; border-radius: 14px; object-fit: contain; background: #fff; padding: 4px; border: 2px solid var(--color-border);" />
               <div style="display: flex; flex-direction: column; gap: 6px;">
                 <label class="btn btn-secondary btn-sm" style="cursor: pointer;">
                   📁 رفع صورة PNG / Upload Photo
@@ -111,7 +111,7 @@
             </div>
             <div class="form-group" style="margin-bottom: 0;">
               <label class="form-label" for="profile-avatar-path" style="font-size: 0.8rem; color: var(--color-text-secondary);">مسار الصورة أو الرابط (PNG Image Path / URL)</label>
-              <input type="text" id="profile-avatar-path" class="form-input" placeholder="/assets/aistudio/trendy_logo_transparent.png" style="font-size: 0.85rem;" />
+              <input type="text" id="profile-avatar-path" class="form-input" placeholder="el doctor logo-01.png" style="font-size: 0.85rem;" />
             </div>
           </div>
 
@@ -130,7 +130,7 @@
             </div>
             <div class="form-group" style="margin-bottom: 0;">
               <label class="form-label" for="logo-url-path" style="font-size: 0.8rem; color: var(--color-text-secondary);">مسار اللوجو أو الرابط (Logo Path / URL)</label>
-              <input type="text" id="logo-url-path" class="form-input" placeholder="./logo.svg" style="font-size: 0.85rem;" />
+              <input type="text" id="logo-url-path" class="form-input" placeholder="/assets/images/eldoctor_logo.svg" style="font-size: 0.85rem;" />
             </div>
           </div>
         </div>
@@ -160,10 +160,11 @@
         <div class="form-group">
           <label class="form-label">Theme Presets</label>
           <select id="theme-preset" class="form-select">
-            <option value="clean-minimalism" selected>Trendy Boutique (#cb9795 &amp; #ffeadb)</option>
-            <option value="dark-luxury">Dark Luxury (Slate &amp; Violet)</option>
-            <option value="ocean-breeze">Ocean Breeze (Cyan &amp; Deep Blue)</option>
-            <option value="sunset-glow">Sunset Glow (Rose &amp; Orange)</option>
+            <option value="clean-minimalism" selected>Clean Minimalism (Indigo & White)</option>
+            <option value="dark-luxury">Dark Luxury (Slate & Violet)</option>
+            <option value="minimal-glass">Minimalist Glassmorphism</option>
+            <option value="ocean-breeze">Ocean Breeze (Cyan & Deep Blue)</option>
+            <option value="sunset-glow">Sunset Glow (Rose & Orange)</option>
             <option value="emerald-forest">Emerald Forest (Dark Emerald)</option>
             <option value="clean-paper">Clean Paper (Light Aesthetic)</option>
             <option value="custom">Custom Color Palette</option>
@@ -215,13 +216,14 @@
           <div class="form-group">
             <label class="form-label">Font Family</label>
             <select id="typography-font" class="form-select">
-              <option value="Cairo">Cairo (Arabic Boutique)</option>
-              <option value="Cormorant Garamond">Cormorant Garamond (Luxury Serif)</option>
               <option value="Plus Jakarta Sans">Plus Jakarta Sans</option>
+              <option value="Inter">Inter</option>
               <option value="Outfit">Outfit</option>
               <option value="Playfair Display">Playfair Display (Serif)</option>
+              <option value="Space Grotesk">Space Grotesk</option>
               <option value="Poppins">Poppins</option>
               <option value="Montserrat">Montserrat</option>
+              <option value="JetBrains Mono">JetBrains Mono (Code)</option>
             </select>
           </div>
 
